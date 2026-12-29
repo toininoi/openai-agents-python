@@ -8,6 +8,8 @@
       
       
       
+        <link rel="canonical" href="https://openai.github.io/openai-agents-python/ko/ref/models/openai_provider/">
+      
       
       
       
@@ -718,7 +720,7 @@
   <span class="md-ellipsis">
     
   
-    Realtime agents 가이드
+    실시간 에이전트 가이드
   
 
     
@@ -831,7 +833,7 @@
   <span class="md-ellipsis">
     
   
-    파이프라인 및 워크플로
+    파이프라인과 워크플로
   
 
     
@@ -1392,6 +1394,147 @@
   
   
   
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_18" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_18" id="__nav_4_18_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent2Agent (A2A)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_18_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_18">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agent2Agent (A2A)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../a2a/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent2Agent (A2A)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../a2a/client/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A2A를 통한 원격 에이전트 호출
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../a2a/executor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A2A를 통한 에이전트 서빙
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../../tracing/" class="md-nav__link">
         
@@ -1512,7 +1655,7 @@
   <span class="md-ellipsis">
     
   
-    릴리스 프로세스/변경 로그
+    릴리스 프로세스 및 변경 이력
   
 
     
@@ -1989,7 +2132,7 @@
 </span><span id="__span-0-76"><a id="__codelineno-0-76" name="__codelineno-0-76"></a><span class="sd">            use_responses_websocket: Whether to use websocket transport for the OpenAI responses</span>
 </span><span id="__span-0-77"><a id="__codelineno-0-77" name="__codelineno-0-77"></a><span class="sd">                API.</span>
 </span><span id="__span-0-78"><a id="__codelineno-0-78" name="__codelineno-0-78"></a><span class="sd">            strict_feature_validation: Whether Chat Completions models should raise a UserError</span>
-</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a><span class="sd">                when callers pass Responses-only features such as previous_response_id,</span>
+</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a><span class="sd">                when callers pass unsupported features such as previous_response_id,</span>
 </span><span id="__span-0-80"><a id="__codelineno-0-80" name="__codelineno-0-80"></a><span class="sd">                conversation_id, prompt, or non-text-only tool outputs. Defaults to False, which</span>
 </span><span id="__span-0-81"><a id="__codelineno-0-81" name="__codelineno-0-81"></a><span class="sd">                preserves the default compatibility behavior.</span>
 </span><span id="__span-0-82"><a id="__codelineno-0-82" name="__codelineno-0-82"></a><span class="sd">            agent_registration: Optional agent registration configuration.</span>
@@ -2422,7 +2565,7 @@ API.</p>
             <td>
               <div class="doc-md-description">
                 <p>Whether Chat Completions models should raise a UserError
-when callers pass Responses-only features such as previous_response_id,
+when callers pass unsupported features such as previous_response_id,
 conversation_id, prompt, or non-text-only tool outputs. Defaults to False, which
 preserves the default compatibility behavior.</p>
               </div>
@@ -2606,7 +2749,7 @@ chunk semantics are not reliable enough for incremental processing.</p>
 </span><span id="__span-0-76"><a id="__codelineno-0-76" name="__codelineno-0-76"></a><span class="sd">        use_responses_websocket: Whether to use websocket transport for the OpenAI responses</span>
 </span><span id="__span-0-77"><a id="__codelineno-0-77" name="__codelineno-0-77"></a><span class="sd">            API.</span>
 </span><span id="__span-0-78"><a id="__codelineno-0-78" name="__codelineno-0-78"></a><span class="sd">        strict_feature_validation: Whether Chat Completions models should raise a UserError</span>
-</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a><span class="sd">            when callers pass Responses-only features such as previous_response_id,</span>
+</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a><span class="sd">            when callers pass unsupported features such as previous_response_id,</span>
 </span><span id="__span-0-80"><a id="__codelineno-0-80" name="__codelineno-0-80"></a><span class="sd">            conversation_id, prompt, or non-text-only tool outputs. Defaults to False, which</span>
 </span><span id="__span-0-81"><a id="__codelineno-0-81" name="__codelineno-0-81"></a><span class="sd">            preserves the default compatibility behavior.</span>
 </span><span id="__span-0-82"><a id="__codelineno-0-82" name="__codelineno-0-82"></a><span class="sd">        agent_registration: Optional agent registration configuration.</span>
